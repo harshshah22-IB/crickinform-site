@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Info Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Cricket Info Hub</h1>
+        <p>Your go-to source for cricket updates!</p>
+    </header>
+    
+    <section id="news">
+        <h2>Latest News</h2>
+        <article>
+            <h3>India Wins T20 Series Against Australia</h3>
+            <p>India clinched the series 3-1 with a thrilling final match. Virat Kohli scored a century!</p>
+            <img src="images/Cricket.webp" alt="Vegan Salad">        </article>
+        <!-- Add more news articles here -->
+    </section>
+    
+    <section id="players">
+        <h2>Player Spotlight</h2>
+        <div class="player-card">
+            <img src="images/Virat Kohli.jpg" alt="Vegan Salad">
+            <h3>Virat Kohli</h3>
+            <p>Captain of India, known for his aggressive batting. ODI Centuries: 43</p>
+        </div>
+        <!-- Add more players -->
+    </section>
+    
+    <section id="stats">
+        <h2>Recent Match Results</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Match</th>
+                    <th>Winner</th>
+                    <th>Score</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>India vs Australia (T20)</td>
+                    <td>India</td>
+                    <td>180/5</td>
+                </tr>
+                <tr>
+                    <td>England vs Pakistan (Test)</td>
+                    <td>England</td>
+                    <td>350/7</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    
+    <section id="poll">
+        <h2>Quick Poll: Favorite Cricket Team?</h2>
+        <button onclick="vote('India')">India</button>
+        <button onclick="vote('Australia')">Australia</button>
+        <button onclick="vote('England')">England</button>
+        <p id="result"></p>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
